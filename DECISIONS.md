@@ -189,6 +189,35 @@ Status legend: 🟢 accepted · 🟡 proposed (needs owner sign-off) · 🔵 res
   [OPEN_QUESTIONS](docs/OPEN_QUESTIONS.md) Q5/Q14.
 - **Date:** 2026-07-03
 
+## D-014 — M1 configuration: DPDP · India · Indian SaaS startup · synthetic · curated ground truth 🟢
+- **Problem:** M1 needs a single, low-variable configuration to prove the reasoning loop without
+  confounding factors.
+- **Decision (owner, 2026-07-03):** **Standard/jurisdiction = DPDP (India)** (public text, no ISO
+  copyright issue, small scope); **persona = Indian B2B SaaS startup, 5–50 employees** approaching its
+  first enterprise customer (determination wedge, Q16); **benchmark company = synthetic** (`AcmeCRM`,
+  [company_001](benchmark/cases/company_001/README.md)); **ground truth = curated reference**
+  (public DPDP + in-house reasoning), frozen, independent expert review deferred.
+- **Reason:** Minimises variables while maximising learning; a synthetic, curated case is repeatable,
+  publishable, NDA-free, and controls LLM-recall contamination (RQ6). Resolves Q1–Q4, Q15, Q16.
+- **Alternatives rejected:** SOC 2/ISO 27001 first (bigger scope / copyright); real design partner
+  first (changing facts, NDA — deferred to a later milestone); hired auditor labels (cost/slow — later).
+- **Evidence:** Architecture-review answers, 2026-07-03. See [BENCHMARK](docs/BENCHMARK.md),
+  [MVP](docs/MVP.md).
+- **Date:** 2026-07-03
+
+## D-015 — M1 contracts are benchmark-shaped drafts, not frozen 🟢
+- **Problem:** Freezing the reasoning contracts (`Requirement`, `DecisionObject`, `ReadinessPlan`)
+  before a single real reasoning run risks committing to the wrong schema.
+- **Decision:** These three contracts are **Draft — subject to first benchmark replay**, kept
+  intentionally *minimal*; the schema grows from evidence produced by the [company_001](benchmark/cases/company_001/README.md)
+  run, not up front. (`company_facts` and `knowledge_record` are more stable, as the benchmark input
+  depends on them.) The benchmark case is built **before** expanding any schema.
+- **Reason:** "Let the benchmark shape the architecture, not the reverse" — the discipline that
+  strengthened the prior engine. Candidate fields are recorded but excluded until proven needed.
+- **Alternatives rejected:** freezing contracts now (premature); deleting them (loses the design work).
+- **Evidence:** Architecture-review guidance, 2026-07-03. See [contracts/README](contracts/README.md).
+- **Date:** 2026-07-03
+
 ---
 
 ## Template for new decisions

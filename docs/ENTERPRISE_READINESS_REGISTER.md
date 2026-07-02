@@ -138,7 +138,7 @@ an **owner decision, not missing work**: the LICENSE choice ([OPEN_QUESTIONS](OP
 | [CHANGELOG](../CHANGELOG.md) | ✅ Have | Milestone-based history. |
 | **This register** | ✅ Have | ERI's canonical readiness Decision Object, dogfooded. |
 | [COMPANY_FACTS](COMPANY_FACTS.md) | ✅ Have | The canonical *input* template — the facts the register reasons from. |
-| `ASSUMPTIONS.md` | 🕓 **Deferred to M1** | Assumptions currently live in [OPEN_QUESTIONS](OPEN_QUESTIONS.md)/[RISKS](RISKS.md). A dedicated register is an *implementation-support* doc — **explicitly not written this phase** (no Phase-0 scope creep). |
+| [`ASSUMPTIONS.md`](../ASSUMPTIONS.md) | ✅ Have (M1) | Created at M1 kickoff (2026-07-03). Consolidates assumptions A1–A12 with status + validating RQ. Was correctly deferred out of Phase 0. |
 | `GLOSSARY.md` | ⛔ Not now | Optional; core terms are defined inline. Trigger: a second contributor mis-uses a term. |
 
 ## F. Interface Contracts — **Recommended this phase**, 🕓 deferred to M1
@@ -147,7 +147,7 @@ The contracts **exist as prose** inside [ARCHITECTURE](ARCHITECTURE.md) and [DOM
 
 | Candidate | Status | Decision & trigger |
 |---|---|---|
-| `contracts/*.md` (company_profile, requirement, decision_object, knowledge_record) | 🕓 **Deferred to M1** | Standing up a `/contracts` folder is the **first act of M1**, *not* Phase 0. These are implementation-support docs; writing them now is scope creep into a phase we are freezing. |
+| [`contracts/*.md`](../contracts/) (company_facts, knowledge_record, requirement, decision_object, readiness_plan) | ✅ Have (M1) | Stood up as the **first act of M1** (2026-07-03) — prose interfaces frozen before code. Was correctly deferred out of Phase 0. |
 | Contracts **as JSON Schema / code** | ⛔ Not now | Out of scope until the freeze passes ([D-008](../DECISIONS.md)). Trigger: architecture-review approval → M1. |
 
 ## G. Engineering & Developer artifacts — **Unnecessary until code (M1)**, 🕓 deferred (correct)

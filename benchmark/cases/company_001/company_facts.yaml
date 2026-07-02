@@ -1,0 +1,38 @@
+# Benchmark input for company_001 — AcmeCRM (synthetic).
+# Conforms to contracts/company_facts.md. This is the ONLY thing the engine sees.
+
+company:
+  name: "AcmeCRM"
+  industry: "SaaS"          # B2B CRM
+  stage: "seed"
+  employees: 18
+
+jurisdiction:
+  incorporated_in: "India"
+  operates_in: ["India"]
+  customers_in: ["India"]
+
+data:
+  stores_personal_data: true          # account users' PII (name, email, phone)
+  data_types: ["name", "email", "phone"]
+  processes_payments: false           # billing via external gateway; no card data stored
+  is_data_processor_for_customers: true   # stores its customers' CONTACT LISTS on their behalf
+
+system:
+  cloud: "AWS"
+  hosting_regions: ["ap-south-1"]
+  in_production: true
+  public_internet_facing: true
+  has_ci_cd: true
+  third_party_subprocessors: ["AWS", "SendGrid"]   # infra + transactional email
+
+business:
+  customer_type: "B2B"
+  target: "enterprise"                # first enterprise deal in progress
+  pursuing_certifications: []          # NONE yet — deliberately, to test restraint
+  launch_timeline: "already in production"
+
+existing_artifacts:
+  documents: ["README", "Architecture.md"]
+  controls: []
+  evidence: []

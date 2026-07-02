@@ -83,6 +83,12 @@ Recommended reading order (also see [QUICK_START](QUICK_START.md)):
 | COMPANY_FACTS | The canonical input the engine reasons from (facts-first) |
 | ENTERPRISE_READINESS_REGISTER | ERI's own Decision Object: what this repo needs vs deliberately does not (the thesis, dogfooded) |
 
+| Milestone 1 | Purpose |
+|---|---|
+| [benchmark/cases/company_001/](benchmark/cases/company_001/README.md) | **The first benchmark case (AcmeCRM)** — synthetic company + curated DPDP ground truth the engine replays against |
+| [contracts/](contracts/) | Prose interfaces between planes; the reasoning ones are **draft/benchmark-shaped** (grown by evidence) |
+| [ASSUMPTIONS.md](ASSUMPTIONS.md) | Load-bearing assumptions (A1–A12) with status + validating research question |
+
 ## Stop condition (this phase)
 
 When all documentation is complete, **stop**. Do not write code, build parsers/prompts/RAG/vector

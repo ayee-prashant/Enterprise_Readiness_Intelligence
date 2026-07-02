@@ -3,9 +3,30 @@
 All notable changes to this project are recorded here. This project uses milestone-based versioning
 during research (see [ROADMAP](docs/ROADMAP.md)); semantic versioning begins at first implementation.
 
-## [Unreleased]
+## [Unreleased] — Milestone 1 (in progress)
 
-Nothing pending — see the Architecture-Review changes below, after which **Phase 0 is frozen**.
+**M1 started 2026-07-03** (owner-approved unfreeze). Reasoning-loop implementation has begun with its
+first, decision-independent act:
+
+### Added
+- **`benchmark/cases/company_001/` — the first benchmark case (`AcmeCRM`), the heart of M1.** A synthetic
+  Indian B2B SaaS startup with curated DPDP ground truth: `company_facts.yaml` + `expected_requirements`
+  (10 Mandatory / 3 Recommended / 2 Optional / 5 Unnecessary, each traced to a DPDP section) +
+  `expected_gaps` + `expected_priority` + `expert_reasoning`. Every future engine version replays against
+  it. Built **before** expanding any schema.
+- `contracts/` — prose interfaces: [company_facts](contracts/company_facts.md) +
+  [knowledge_record](contracts/knowledge_record.md) (stable); [requirement](contracts/requirement.md),
+  [decision_object](contracts/decision_object.md), [readiness_plan](contracts/readiness_plan.md) marked
+  **🟠 Draft — benchmark-shaped** (minimal; grown by evidence, [D-015](DECISIONS.md)).
+- [ASSUMPTIONS.md](ASSUMPTIONS.md) — testable assumption register (A1–A12) with status + validating RQ.
+
+### Decided (owner, 2026-07-03 — [D-014](DECISIONS.md))
+- **M1 config:** DPDP (India) · Indian B2B SaaS startup persona (5–50) · synthetic benchmark company ·
+  curated reference ground truth. Resolves [OPEN_QUESTIONS](docs/OPEN_QUESTIONS.md) Q1–Q4, Q15, Q16.
+- Contracts are **drafts, not frozen** — the benchmark shapes the schema ([D-015](DECISIONS.md)).
+
+### Still open
+- LICENSE (Q7); independent expert review of the ground truth (later milestone, A11).
 
 ## [V0.1.1] — Architecture Review & Freeze — 2026-07-03
 

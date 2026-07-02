@@ -5,12 +5,13 @@
 
 ## A. Owner decisions needed to unblock the MVP
 
-| # | Question | Why it matters | Options |
+| # | Question | Why it matters | Decision (2026-07-03, [D-014](../DECISIONS.md)) |
 |---|---|---|---|
-| Q1 | **Which single standard** for the MVP? | Sets the entire MVP knowledge pack and benchmark | SOC 2 · ISO 27001 · GDPR · DPDP |
-| Q2 | **Which single jurisdiction**? | Determines applicable law + benchmark case | India (DPDP) · EU (GDPR) · US · other |
-| Q3 | **Which benchmark company** (the first expert-labeled ground truth)? | No reasoning benchmark without it | A real design-partner company · a realistic synthetic company · an anonymized case |
-| Q4 | **Who provides expert ground truth** (the "human expert" in the benchmark)? | The benchmark's validity depends on label quality | In-house expertise · hired consultant/auditor · advisor |
+| Q1 | **Which single standard** for the MVP? | Sets the entire MVP knowledge pack and benchmark | ✅ **DPDP** — public text, no copyright issue, small scope, India-aligned |
+| Q2 | **Which single jurisdiction**? | Determines applicable law + benchmark case | ✅ **India** — single jurisdiction; overlapping-jurisdiction reasoning stays Q19 |
+| Q3 | **Which benchmark company** (the first ground truth)? | No reasoning benchmark without it | ✅ **Synthetic** — `AcmeCRM` ([company_001](../benchmark/cases/company_001/README.md)); repeatable, publishable, no NDA |
+| Q4 | **Who provides expert ground truth**? | The benchmark's validity depends on label quality | ✅ **Curated reference** (public DPDP + in-house reasoning), frozen; independent expert review later (A11) |
+| Q5b | MVP input depth | see Q5 above | ✅ facts-first ([D-013](../DECISIONS.md)) |
 | Q5 | ~~**MVP input depth:** deep repo parsing vs structured fact input?~~ **RESOLVED → facts-first** ([D-013](../DECISIONS.md)) | Controls MVP scope and R12 (wrong facts) | ✅ Decided: hand-written [COMPANY_FACTS](COMPANY_FACTS.md); repo extraction is a later adapter |
 
 ## B. Legal / IP (need a decision, possibly counsel)
@@ -38,8 +39,8 @@
 
 | # | Question | Why it matters |
 |---|---|---|
-| Q15 | **Who is the first customer persona** (seed SaaS pre-enterprise-deal? eng leader told to "get SOC 2"?)? | Validates the [PROBLEM_STATEMENT](PROBLEM_STATEMENT.md) hypotheses |
-| Q16 | Is the wedge **"tell me what I need"** (determination) or **"get me audit-ready"** (outcome)? | Shapes positioning and MVP framing |
+| Q15 | **Who is the first customer persona**? | Validates the [PROBLEM_STATEMENT](PROBLEM_STATEMENT.md) hypotheses | ✅ **Indian B2B SaaS startup, 5–50 employees**, approaching its first enterprise customer, no compliance team ([D-014](../DECISIONS.md)) |
+| Q16 | Is the wedge **"tell me what I need"** (determination) or **"get me audit-ready"** (outcome)? | Shapes positioning and MVP framing | ✅ **Determination** — the persona is chosen precisely because "what do I actually need?" is unanswered (the eng-leader-"get SOC 2" outcome wedge is deferred to M2) |
 | Q17 | What is the **on-prem story** for the first design partner (do they require it on day one)? | Prioritizes provider-abstraction work ([SECURITY](SECURITY.md), M4) |
 
 ## E. Known unknowns (research, not decisions)
