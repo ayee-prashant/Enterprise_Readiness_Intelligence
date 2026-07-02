@@ -1,0 +1,22 @@
+ENTERPRISE READINESS INTELLIGENCE (ERI)
+Copyright (c) 2026. All rights reserved.
+
+STATUS: LICENSE PENDING OWNER DECISION (Research V0.1, Architecture Phase).
+
+This repository currently contains architecture and research documentation only.
+No source code, models, or data are distributed under this file yet.
+
+Until the owner selects and commits a formal license, the following interim terms apply:
+
+  - All rights are reserved by the copyright holder.
+  - This material is proprietary and confidential.
+  - No permission is granted to copy, modify, distribute, sublicense, or use these
+    documents except by the copyright holder and expressly authorized reviewers.
+
+A definitive license (e.g. proprietary/commercial, or an open-source license such as
+Apache-2.0 or MIT for any portion the owner chooses to open) must be selected before
+implementation begins. This is tracked as an owner decision in docs/OPEN_QUESTIONS.md.
+
+NOTE ON THIRD-PARTY STANDARDS TEXT: many standards (e.g. ISO/IEC 27001) are copyrighted
+and may not be redistributed. ERI must reference such standards by identifier and control
+mapping, not by reproducing their text. See docs/KNOWLEDGE_ACQUISITION.md and docs/RISKS.md.
